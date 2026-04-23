@@ -19,7 +19,10 @@ ensureDir(outputDir);
 
 app.use(
   cors({
-    origin: CLIENT_URL,
+    origin: [
+      "http://localhost:5173",
+      "https://classy-raindrop-e3b33a.netlify.app"
+    ],
   })
 );
 app.use(express.json());

@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import axios from "axios";
 import { useDropzone } from "react-dropzone";
 
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "http://localhost:5000";
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "https://image-audio-compressor.onrender.com";
 
 function App() {
   const [files, setFiles] = useState([]);
